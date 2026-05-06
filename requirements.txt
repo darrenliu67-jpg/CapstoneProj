@@ -1,0 +1,25 @@
+# IT Onboarding Concierge — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# --- Core LLM & Agent Framework ---
+langchain==0.3.25
+langchain-openai==0.3.18
+langchain-community==0.3.23
+langchain-text-splitters==0.3.8
+langgraph==0.4.5
+
+# --- OpenAI SDK ---
+openai==1.82.0
+
+# --- Vector Database & Embeddings ---
+chromadb==0.6.3
+
+# --- Streamlit UI ---
+streamlit==1.45.1
+
+# --- Environment Variables ---
+python-dotenv==1.1.0
+
+# --- Utilities ---
+pydantic==2.11.4
+tiktoken==0.9.0
